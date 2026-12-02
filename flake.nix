@@ -4,7 +4,7 @@
   # The rev the host repository pins, so a standalone `nix build` here and the
   # host build use the same nixpkgs. Consumers usually pass
   # `inputs.nixpkgs.follows = "nixpkgs"` and ignore this pin.
-  inputs.nixpkgs.url = "github:NixOS/nixpkgs/2786a2a72088ecf32aea5b3ec52099e6a7cff78f";
+  inputs.nixpkgs.url = "github:NixOS/nixpkgs/113c61690ba6e41a3ad5d24e97c0e34f87667543";
 
   outputs =
     { self, nixpkgs }:
